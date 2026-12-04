@@ -12,6 +12,9 @@ Press **Super+Z** to zoom in, and press it again to zoom out.
 
 <img src="docs/demo.gif" width="700" alt="Z.I.G.Demo">
 
+
+> Note: This is part of my GNOME presenter suite of tools including [Draw on Gnome](https://extensions.gnome.org/extension/7921/draw-on-gnome/) and [Roll On Gnome](https://extensions.gnome.org/extension/11938/roll-on-gnome/).
+
 ## Why this exists
 
 GNOME's built-in zoom magnifies every screen at once (by default). That's a problem if you present, teach,
